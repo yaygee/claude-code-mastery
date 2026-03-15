@@ -1,0 +1,16 @@
+# macOS
+.DS_Store
+
+# Claude Code - exclude sensitive files
+.claude/history.jsonl
+.claude/session-env/
+.claude/cache/
+.claude/debug/
+.claude/plans/
+.claude/file-history/
+.claude/shell-snapshots/
+.claude/stats-cache.json
+.claude/telemetry/
+.claude/todos/
+.claude/projects/
+.claude/plugins/marketplaces/

@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(find:*)",
+      "Bash(mdfind:*)",
+      "Bash(while read file)",
+      "Bash(do cp \"$file\" ~/Desktop/페니웨촬/PICK/)",
+      "Bash(done)",
+      "Bash(ls:*)",
+      "Bash(while read f)",
+      "Bash(do echo \"=== $f ===\")",
+      "Bash(mdls:*)",
+      "Bash(do cp \"$f\" ~/Downloads/251214_안예지님_이형민님/예지형민_셀렉/)",
+      "Bash(curl:*)"
+    ]
+  }
+}
